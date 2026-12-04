@@ -1,9 +1,11 @@
-# Gnomes vs Bugs — PREVIEW
+# This preview has moved
 
-**PREVIEW build** of Gnomes vs Bugs, a garden tower-defense game (v0.1.2). Work in progress; things will change.
+**Gnomes vs Bugs** is now **Gnome Patrol**.
 
-Play it in a desktop or phone browser (landscape on phones). Place six kinds of gnomes beside a winding path and protect the prize pumpkin from 30 waves of armored bugs in each of three gardens: Birdbath Bend, Compost Heap Hollow, and Potting Shed Steps. Start a wave when you are ready, speed the action up, and spend Acorns on upgrades. Progress and settings are saved in your browser only.
+The playable preview lives at:
 
-No ads, no tracking, no accounts.
+https://fecklesspleb.github.io/gnome-patrol/
 
-Every gnome, bug, map, and icon is drawn in code at run time, and every sound is generated with the Web Audio API. There are no third-party image, audio, or font files. See `LICENSES.md`.
+This repository (`fecklesspleb/gnomes-vs-bugs-preview`) stays published as a permanent redirect. The page sends visitors to the new address and keeps any query string or hash. Existing browser saves still work on the new page: the internal save key was not changed.
+
+Do not put the game build back in this repo.
